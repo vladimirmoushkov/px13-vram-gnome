@@ -1,0 +1,7 @@
+{
+  "uuid": "px13-vram@local",
+  "name": "PX13 VRAM",
+  "description": "Show reserved AMDGPU memory and choose the preset for the next boot.",
+  "shell-version": ["51"],
+  "version": 1
+}
